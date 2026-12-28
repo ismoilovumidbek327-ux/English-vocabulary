@@ -1,0 +1,6 @@
+{
+  "name": "Lexicon Arena",
+  "description": "An interactive C1 and C2 English vocabulary mastery game platform featuring 20 playable mini-games, 1,000+ words with English and Uzbek explanations, British and American audio pronunciation, spaced repetition, and analytics.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
